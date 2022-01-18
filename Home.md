@@ -1,1 +1,1 @@
- 
+ ![](https://github.com/N1ghtWatch/HospitalData/blob/main/Hospital%20Data%20Images/2022-01-18%20(2).png)
